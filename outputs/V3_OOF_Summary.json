@@ -1,0 +1,56 @@
+{
+  "schema": "VSIGN_V3_POSEMOTION_C3_V1",
+  "train_samples": 162,
+  "source": "TRAIN_ONLY_GROUP_OOF",
+  "group_count": 109,
+  "epochs_per_fold": 45,
+  "seed": 20261104,
+  "accuracy": 0.9012345679012346,
+  "macro_f1": 0.8997249563948474,
+  "confusion": [
+    [
+      32,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      31,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      30,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      3,
+      23
+    ]
+  ],
+  "class_order": [
+    "Nhà",
+    "Thức dậy",
+    "Chân",
+    "Rẽ trái",
+    "Mời vào"
+  ],
+  "no_val_or_test_used": true,
+  "model_scores_uncalibrated": true
+}

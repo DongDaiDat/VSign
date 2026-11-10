@@ -1,0 +1,47 @@
+{
+  "schema": "VSIGN_V3_POSEMOTION_C3_V1",
+  "source": "REUSED_C3_VALIDATION_DESCRIPTIVE_ONLY",
+  "n": 35,
+  "accuracy": 0.9428571428571428,
+  "macro_f1": 0.9400000000000001,
+  "confusion": [
+    [
+      7,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      5
+    ]
+  ],
+  "model_sha256": "835f601985d8f245596a4f47cb17585fdf4cf4fe0739ebe71cfd088720675757",
+  "all_35_in_denominator": true,
+  "not_a_new_blind_test": true
+}

@@ -1,0 +1,182 @@
+{
+  "model_sha256": "835f601985d8f245596a4f47cb17585fdf4cf4fe0739ebe71cfd088720675757",
+  "train_oof": {
+    "n": 162,
+    "accuracy": 0.9012345679012346,
+    "macro_f1": 0.8997249563948472,
+    "confusion": [
+      [
+        32,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        30,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        30,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        3,
+        23
+      ]
+    ],
+    "per_class": {
+      "Nhà": {
+        "support": 35,
+        "correct": 32,
+        "precision": 0.9411764705882353,
+        "recall": 0.9142857142857143,
+        "f1": 0.9275362318840579
+      },
+      "Thức dậy": {
+        "support": 33,
+        "correct": 30,
+        "precision": 0.9090909090909091,
+        "recall": 0.9090909090909091,
+        "f1": 0.9090909090909091
+      },
+      "Chân": {
+        "support": 33,
+        "correct": 31,
+        "precision": 0.8611111111111112,
+        "recall": 0.9393939393939394,
+        "f1": 0.8985507246376813
+      },
+      "Rẽ trái": {
+        "support": 33,
+        "correct": 30,
+        "precision": 0.8823529411764706,
+        "recall": 0.9090909090909091,
+        "f1": 0.8955223880597014
+      },
+      "Mời vào": {
+        "support": 28,
+        "correct": 23,
+        "precision": 0.92,
+        "recall": 0.8214285714285714,
+        "f1": 0.8679245283018867
+      }
+    }
+  },
+  "reused_validation": {
+    "n": 35,
+    "accuracy": 0.9428571428571428,
+    "macro_f1": 0.9400000000000001,
+    "confusion": [
+      [
+        7,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5
+      ]
+    ],
+    "per_class": {
+      "Nhà": {
+        "support": 8,
+        "correct": 7,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333
+      },
+      "Thức dậy": {
+        "support": 7,
+        "correct": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Chân": {
+        "support": 7,
+        "correct": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Rẽ trái": {
+        "support": 7,
+        "correct": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      "Mời vào": {
+        "support": 6,
+        "correct": 5,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      }
+    }
+  },
+  "validation_errors": [
+    {
+      "path": "Nhà/973294.mp4",
+      "true_label": "Nhà",
+      "pred_label": "Mời vào",
+      "score_uncalibrated": 0.78889,
+      "hand_coverage": 0.5,
+      "pose_coverage": 1.0
+    },
+    {
+      "path": "Mời vào/173201.mp4",
+      "true_label": "Mời vào",
+      "pred_label": "Rẽ trái",
+      "score_uncalibrated": 0.82965,
+      "hand_coverage": 0.5667,
+      "pose_coverage": 0.6
+    }
+  ],
+  "train_val_sha_disjoint": true,
+  "validation_is_not_blind_test": true,
+  "scores_are_uncalibrated": true
+}
