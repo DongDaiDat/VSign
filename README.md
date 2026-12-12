@@ -1,6 +1,6 @@
-# VSign V3 PoseMotionNet
+# VSign
 
-VSign V3 là prototype nghiên cứu nhận diện ngôn ngữ ký hiệu Việt Nam đơn lẻ
+VSign là prototype nghiên cứu nhận diện ngôn ngữ ký hiệu Việt Nam đơn lẻ
 (isolated sign recognition). Phiên bản này biểu diễn video bằng các điểm đặc
 trưng bàn tay và tư thế, sau đó dùng PoseMotionNet để phân loại một trong năm
 ký hiệu đã được huấn luyện.
@@ -202,14 +202,3 @@ Các kết quả hiện tại chưa chứng minh:
 Ưu tiên tiếp theo là xác minh nhãn và danh tính người thực hiện, bổ sung tập
 Test độc lập, xây dựng baseline/ablation, đo latency và hoàn thiện đánh giá
 ngoài tập đóng.
-
-## Tác giả
-
-- **Ngô Nhật Quang** — 23010134, KTPM_EL1
-- **Giảng viên hướng dẫn:** TS. Trần Đình Tân
-- **Phenikaa University**
-
-## License
-
-Chưa công bố license. Vui lòng liên hệ tác giả trước khi sử dụng lại dữ liệu,
-checkpoint hoặc mã nguồn cho mục đích khác.
